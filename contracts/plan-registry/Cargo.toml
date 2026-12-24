@@ -1,0 +1,25 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "payflow-plan-registry"
+version = { workspace = true }
+edition = { workspace = true }
+rust-version = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+name = "payflow_plan_registry"
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+payflow-shared = { path = "../shared" }
+payflow-common = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+
+[lints]
+workspace = true

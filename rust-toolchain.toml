@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[toolchain]
+channel = "1.96.0"
+# `stellar contract build` targets wasm32v1-none, the target Soroban expects.
+targets = ["wasm32v1-none"]
